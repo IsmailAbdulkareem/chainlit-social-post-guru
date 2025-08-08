@@ -1,0 +1,6 @@
+python-dotenv
+tweepy
+openai
+google-generativeai
+apscheduler
+chainlit
